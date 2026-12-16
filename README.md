@@ -1,4 +1,3 @@
-<!-- TODO: user supplies header gif. Put the file at assets/header.gif (this line and the image tag below can stay as they are). -->
 ![header](assets/header.gif)
 
 # Qwen-4-35B-A3B Heretic v3 ATX 24GB 4.6bpw (llamAmpere, RTX 3090)
