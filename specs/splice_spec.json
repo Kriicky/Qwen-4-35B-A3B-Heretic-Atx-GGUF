@@ -1,0 +1,5 @@
+{"threads": 12,
+ "edits": [
+  {"kind": "scale_cols", "dir": "/work/scales", "tensors": ["blk\\.(1[89]|2\\d|3\\d)\\.ffn_down_shexp\\.weight"], "label": "smooth_down_shexp"},
+  {"kind": "scale_cols", "dir": "/work/scales", "tensors": ["blk\\.(1[89]|2\\d|3\\d)\\.ssm_out\\.weight"], "label": "smooth_ssm_out"}
+ ]}

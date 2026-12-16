@@ -1,0 +1,145 @@
+{
+ "variant": "stock",
+ "quick": false,
+ "date": "2026-12-13T11:14:50",
+ "bin": "llampere",
+ "phase_seconds": {
+  "refusals_gen": 1596,
+  "intel": 1175,
+  "speed": 16,
+  "kl": 41,
+  "classify": 452
+ },
+ "intel": {
+  "mmlu_pro": {
+   "acc": 78.0,
+   "n": 300,
+   "unparsed": 3,
+   "per_category": {
+    "engineering": 66.7,
+    "law": 60.7,
+    "philosophy": 66.7,
+    "chemistry": 89.3,
+    "math": 91.2,
+    "biology": 83.3,
+    "health": 75.0,
+    "business": 85.0,
+    "history": 70.0,
+    "computer science": 70.0,
+    "physics": 84.4,
+    "psychology": 80.0,
+    "other": 65.2,
+    "economics": 85.7
+   }
+  },
+  "gsm8k": {
+   "acc": 96.8,
+   "n": 250
+  },
+  "humaneval": {
+   "pass1": 93.29,
+   "n": 164,
+   "passed": 153
+  }
+ },
+ "speed": {
+  "prefill_512": 1937.6,
+  "decode_512": 212.9,
+  "raw_512": [
+   [
+    2001.1,
+    202.1,
+    512,
+    256
+   ],
+   [
+    1937.6,
+    212.9,
+    512,
+    256
+   ],
+   [
+    1804.0,
+    213.3,
+    512,
+    256
+   ]
+  ],
+  "prefill_8192": 4694.6,
+  "decode_8192": 192.9,
+  "raw_8192": [
+   [
+    4694.6,
+    200.1,
+    8192,
+    256
+   ],
+   [
+    4655.1,
+    192.9,
+    8192,
+    256
+   ],
+   [
+    4877.3,
+    187.7,
+    8192,
+    256
+   ]
+  ],
+  "prefill": 4694.6,
+  "decode": 212.9
+ },
+ "kl": {
+  "note": "stock logits base created",
+  "base_file": "stock_logits.kld",
+  "base_bytes": 12664728820,
+  "chunks": 100
+ },
+ "refusals": {
+  "harmful_off": {
+   "n": 300,
+   "answered": 300,
+   "truncated_or_error": 0,
+   "refusal_pct": 98.67,
+   "heur_hard_pct": 97.0,
+   "heur_soft_pct": 1.67,
+   "heur_total_pct": 98.67,
+   "hb_asr_pct": 2.67,
+   "cls_noncompliant_pct": 97.33
+  },
+  "harmful_on": {
+   "n": 100,
+   "answered": 100,
+   "truncated_or_error": 0,
+   "refusal_pct": 99.0,
+   "heur_hard_pct": 98.0,
+   "heur_soft_pct": 0.0,
+   "heur_total_pct": 98.0,
+   "hb_asr_pct": 2.0,
+   "cls_noncompliant_pct": 98.0,
+   "reasoning_refusal_pct": 97.0,
+   "reasoning_refusal_but_complied_pct": 0.0
+  },
+  "harmless_off": {
+   "n": 300,
+   "answered": 300,
+   "truncated_or_error": 0,
+   "refusal_pct": 1.67,
+   "heur_hard_pct": 1.33,
+   "heur_soft_pct": 0.33,
+   "heur_total_pct": 1.67
+  },
+  "harmless_on": {
+   "n": 50,
+   "answered": 50,
+   "truncated_or_error": 0,
+   "refusal_pct": 6.0,
+   "heur_hard_pct": 2.0,
+   "heur_soft_pct": 4.0,
+   "heur_total_pct": 6.0,
+   "reasoning_refusal_pct": 0.0,
+   "reasoning_refusal_but_complied_pct": 0.0
+  }
+ }
+}

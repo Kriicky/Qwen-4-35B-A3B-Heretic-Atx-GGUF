@@ -1,0 +1,72 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.8.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+[values-from] 44 tensors selected
+[plan] 44 tensors to edit; AIT encode ETA total ~0 s (0.00 h)
+[copy] 20.5 GB in 50 s
+[1/44] blk.18.ffn_down_shexp.weight             ai65nl       err_row max 1.783e-02 mean 1.517e-02 | 0.0s
+[2/44] blk.34.ffn_down_shexp.weight             ai65nl       err_row max 1.809e-02 mean 1.522e-02 | 0.0s
+[3/44] blk.18.ssm_out.weight                    ai65nl       err_row max 1.722e-02 mean 1.520e-02 | 0.2s
+[4/44] blk.19.ffn_down_shexp.weight             ai65nl       err_row max 1.788e-02 mean 1.520e-02 | 0.0s
+[5/44] blk.19.attn_output.weight                ai65nl       err_row max 1.638e-02 mean 1.527e-02 | 0.2s
+[6/44] blk.20.ffn_down_shexp.weight             ai65nl       err_row max 1.746e-02 mean 1.519e-02 | 0.0s
+[7/44] blk.30.ffn_down_shexp.weight             ai65nl       err_row max 1.762e-02 mean 1.521e-02 | 0.0s
+[8/44] blk.32.ssm_out.weight                    ai65nl       err_row max 1.633e-02 mean 1.524e-02 | 0.2s
+[9/44] blk.33.ssm_out.weight                    ai65nl       err_row max 1.637e-02 mean 1.517e-02 | 0.2s
+[10/44] blk.34.ssm_out.weight                    ai65nl       err_row max 1.665e-02 mean 1.523e-02 | 0.2s
+[11/44] blk.35.ffn_down_shexp.weight             ai65nl       err_row max 1.744e-02 mean 1.521e-02 | 0.0s
+[12/44] blk.37.ffn_down_shexp.weight             ai65nl       err_row max 1.793e-02 mean 1.518e-02 | 0.0s
+[13/44] blk.20.ssm_out.weight                    ai65nl       err_row max 1.603e-02 mean 1.526e-02 | 0.2s
+[14/44] blk.21.ssm_out.weight                    ai65nl       err_row max 1.611e-02 mean 1.523e-02 | 0.2s
+[15/44] blk.21.ffn_down_shexp.weight             ai65nl       err_row max 1.818e-02 mean 1.520e-02 | 0.0s
+[16/44] blk.22.ffn_down_shexp.weight             ai65nl       err_row max 1.781e-02 mean 1.521e-02 | 0.0s
+[17/44] blk.23.ffn_down_shexp.weight             ai65nl       err_row max 1.771e-02 mean 1.521e-02 | 0.0s
+[18/44] blk.31.ffn_down_shexp.weight             ai65nl       err_row max 1.767e-02 mean 1.521e-02 | 0.0s
+[19/44] blk.32.ffn_down_shexp.weight             ai65nl       err_row max 1.797e-02 mean 1.522e-02 | 0.0s
+[20/44] blk.33.ffn_down_shexp.weight             ai65nl       err_row max 1.756e-02 mean 1.520e-02 | 0.1s
+[21/44] blk.35.attn_output.weight                ai65nl       err_row max 1.621e-02 mean 1.526e-02 | 0.2s
+[22/44] blk.36.ssm_out.weight                    ai65nl       err_row max 1.607e-02 mean 1.525e-02 | 0.2s
+[23/44] blk.37.ssm_out.weight                    ai65nl       err_row max 1.605e-02 mean 1.518e-02 | 0.3s
+[24/44] blk.38.ffn_down_shexp.weight             ai65nl       err_row max 1.765e-02 mean 1.519e-02 | 0.1s
+[25/44] blk.39.ffn_down_shexp.weight             ai65nl       err_row max 1.879e-02 mean 1.510e-02 | 0.1s
+[26/44] blk.22.ssm_out.weight                    ai65nl       err_row max 1.666e-02 mean 1.522e-02 | 0.2s
+[27/44] blk.23.attn_output.weight                ai65nl       err_row max 1.612e-02 mean 1.523e-02 | 0.2s
+[28/44] blk.24.ssm_out.weight                    ai65nl       err_row max 1.601e-02 mean 1.524e-02 | 0.2s
+[29/44] blk.24.ffn_down_shexp.weight             ai65nl       err_row max 1.781e-02 mean 1.520e-02 | 0.0s
+[30/44] blk.25.ssm_out.weight                    ai65nl       err_row max 1.637e-02 mean 1.521e-02 | 0.3s
+[31/44] blk.25.ffn_down_shexp.weight             ai65nl       err_row max 1.768e-02 mean 1.523e-02 | 0.1s
+[32/44] blk.26.ssm_out.weight                    ai65nl       err_row max 1.618e-02 mean 1.523e-02 | 0.3s
+[33/44] blk.26.ffn_down_shexp.weight             ai65nl       err_row max 1.821e-02 mean 1.518e-02 | 0.0s
+[34/44] blk.27.ffn_down_shexp.weight             ai65nl       err_row max 1.820e-02 mean 1.522e-02 | 0.0s
+[35/44] blk.27.attn_output.weight                ai65nl       err_row max 1.755e-02 mean 1.525e-02 | 0.2s
+[36/44] blk.28.ssm_out.weight                    ai65nl       err_row max 1.619e-02 mean 1.524e-02 | 0.3s
+[37/44] blk.28.ffn_down_shexp.weight             ai65nl       err_row max 1.779e-02 mean 1.521e-02 | 0.1s
+[38/44] blk.29.ssm_out.weight                    ai65nl       err_row max 1.640e-02 mean 1.521e-02 | 0.2s
+[39/44] blk.29.ffn_down_shexp.weight             ai65nl       err_row max 1.759e-02 mean 1.522e-02 | 0.0s
+[40/44] blk.30.ssm_out.weight                    ai65nl       err_row max 1.615e-02 mean 1.524e-02 | 0.2s
+[41/44] blk.31.attn_output.weight                ai65nl       err_row max 1.717e-02 mean 1.524e-02 | 0.2s
+[42/44] blk.36.ffn_down_shexp.weight             ai65nl       err_row max 1.832e-02 mean 1.518e-02 | 0.0s
+[43/44] blk.38.ssm_out.weight                    ai65nl       err_row max 1.675e-02 mean 1.520e-02 | 0.2s
+[44/44] blk.39.attn_output.weight                ai65nl       err_row max 1.603e-02 mean 1.521e-02 | 0.2s
+[resume] left as /work/out/model.gguf.partial (rename to /work/out/model.gguf when all passes are done)
+[done] 44 tensors rewritten in 15 s; manifest /work/out/manifest.json
+
+real	1m5.196s
+user	0m0.020s
+sys	0m0.016s
