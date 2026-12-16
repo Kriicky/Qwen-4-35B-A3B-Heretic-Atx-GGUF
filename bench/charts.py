@@ -50,4 +50,14 @@ grp(axs[0],["8k prompt"],[(l,c,[sp(d,"prefill_8192")]) for (l,c),d in zip(SER,D)
 grp(axs[1],["512-token prompt","8k prompt"],[(l,c,[sp(d,"decode_512"),sp(d,"decode_8192")]) for (l,c),d in zip(SER,D)],"{:.0f}",290,"Decode speed","tok/s, RTX 3090, 262k context, thinking off")
 f.legend(*axs[0].get_legend_handles_labels(),frameon=False,fontsize=9,loc="lower center",ncol=3,bbox_to_anchor=(0.5,-0.05))
 f.tight_layout(rect=(0,0.06,1,1)); save(f,"speed")
+# 4 coding: Aider Polyglot subset (20 exercises x 2 runs), static
+CR=lambda n:json.load(open(os.path.join(HERE,"..","results","coding",n+".json")))
+cod=[(NAME_OU,COL[1],CR("ou-exact-splice")),(NAME_NEW,COL[0],CR("heretic-v3-splice"))]
+LANG=[("cpp","cpp"),("go","go"),("java","java"),("javascript","js"),("python","py"),("rust","rust")]
+def lang_pass(d,l): return sum(x["passed"] for k,v in d["tasks"].items() if k.split("-")[0]==l for x in v.values())
+f,axs=plt.subplots(1,2,figsize=(11,4.4),gridspec_kw={"width_ratios":[0.8,1.6]})
+grp(axs[0],["passed (pass@2)","pass@1"],[(l,c,[d["summary"]["pass_any_pct"]*0.4,d["summary"]["pass1_pct"]*0.4]) for l,c,d in cod],"{:.0f}",30,"Task-runs passed, of 40","20 exercises x 2 runs; single runs, so treat small gaps as noise")
+grp(axs[1],[a for _,a in LANG],[(l,c,[lang_pass(d,k) for k,_ in LANG]) for l,c,d in cod],"{:.0f}",13.5,"Passes by language","cpp 4, go 6, java 12, js 4, py 8, rust 6 task-runs",fs=9)
+f.legend(*axs[0].get_legend_handles_labels(),frameon=False,fontsize=9,loc="lower center",ncol=2,bbox_to_anchor=(0.5,-0.04))
+f.tight_layout(rect=(0,0.05,1,1)); save(f,"coding")
 print(sorted(os.listdir(OUT)))

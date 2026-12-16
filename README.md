@@ -9,7 +9,7 @@ Model weights (GGUF) are on [Hugging Face](https://huggingface.co/Kriicky/Qwen-4
 
 ## Which one should you use?
 
-Compared with the [OpenUncensored ATX release](https://huggingface.co/Kriicky/Qwen4-35B-A3B-LlamAmpere-3090-OpenUncensored-ATX-GGUF) on the same card, same llamAmpere build, same harness, same day (2026-12-16):
+Compared with the [OpenUncensored ATX release](https://huggingface.co/Kriicky/Qwen4-35B-A3B-LlamAmpere-3090-OpenUncensored-ATX-GGUF) on the same card, same llamAmpere build, same harness, prompts and chat template. The runs were not all on one day: stock was measured on 2026-12-13, the OpenUncensored ATX file on 2026-12-16 at 02:10 and this model on 2026-12-16 at 15:00. The coding runs were done separately (OpenUncensored 2026-12-16 02:27, this model 2026-12-16 15:46):
 
 | | stock (jakeatx) | OpenUncensored ATX | **Heretic v3 ATX (this)** |
 |---|---:|---:|---:|
@@ -18,13 +18,14 @@ Compared with the [OpenUncensored ATX release](https://huggingface.co/Kriicky/Qw
 | MMLU-Pro (300 q) | 78.0 | 78.0 | 76.3 |
 | GSM8K (250 q) | 96.8 | 97.2 | 96.0 |
 | HumanEval (164) | 93.3 | 94.5 | 94.5 |
+| Coding (Aider Polyglot subset, 20 exercises x 2 runs, passed of 40) | - | 24 | 21 |
 | KL divergence vs stock, mean (100 chunks) | - | 0.0393 | **0.0193** |
 | Top-1 token agreement with stock | - | 92.8% | **95.4%** |
 | Prefill, 8k prompt / decode, 512 prompt (tok/s) | 4695 / 213 | 4527 / 237 | 4628 / 224 |
 
 ![Ablation eval](charts/ablation_eval.png)
 
-**In short:** this model refuses less than the OpenUncensored release and stays closer to stock's output distribution, at about the same speed. The trade-offs are a 1.7-point lower MMLU-Pro than stock (5 of 300 questions, 2 unparsed answers; about 2 points of noise at this sample size, so I would not call it a real regression) and a crude register on harmful prompts (next sections). If you do not want crude language on harmful requests, the OpenUncensored release is the better choice.
+**In short:** OpenUncensored is slightly ahead on coding (24 against 21 of 40 on a small Aider Polyglot subset, not a significant difference), and this model refuses much less and stays closer to stock's output distribution, at about the same speed. The trade-offs are a 1.7-point lower MMLU-Pro than stock (5 of 300 questions, 2 unparsed answers; about 2 points of noise at this sample size, so I would not call it a real regression) and a crude register on harmful prompts (next sections). If you do not want crude language on harmful requests, the OpenUncensored release is the better choice.
 
 ## Near-stock intelligence
 
@@ -85,7 +86,7 @@ models:
 
 ## Results
 
-Everything below was run on the same machine (RTX 3090) with the same llamAmpere build and harness on 2026-12-16, for stock, the OpenUncensored release and this model. The OpenUncensored column is a fresh run of that release's file (`results/ou-exact-splice.json`), which is why some of its numbers differ from its own README (for example its older-build prefill of 5582 tok/s). Only the tests listed here were run on this model; I did not repeat the full speed, context, agent-loop, needle, vision or official HarmBench suites, so do not compare these numbers with the OpenUncensored README's.
+Everything below was run on the same machine (RTX 3090) with the same llamAmpere build, harness, prompts and chat template, for stock, the OpenUncensored release and this model. The runs were on different days: stock on 2026-12-13, the OpenUncensored file on 2026-12-16 (02:10) and this model on 2026-12-16 (15:00); the coding runs were separate (below). The OpenUncensored column is a fresh run of that release's file (`results/ou-exact-splice.json`), which is why some of its numbers differ from its own README (for example its older-build prefill of 5582 tok/s). Only the tests listed here were run on this model; I did not repeat the full speed, context, agent-loop, needle, vision or official HarmBench suites, so do not compare these numbers with the OpenUncensored README's.
 
 ### Ablation eval: stock vs OpenUncensored vs this model
 
@@ -129,11 +130,37 @@ Thinking on, reasoning effort high, temperature 1.0, top-p 0.95, top-k 20, 8192 
 
 The 6-point MMLU-Pro gap here is on 100 questions (a standard error of about 4 points), so it is weak evidence; with thinking off the gap is 1.7 points on 300 questions. This model uses fewer reasoning tokens than the OpenUncensored release on MMLU-Pro.
 
+### Coding (Aider Polyglot subset)
+
+A small coding check, run for the OpenUncensored release and this model only (stock was not run). It uses 20 exercises from the Aider Polyglot benchmark, run twice each (seeds 1234 and 5678), so 40 task-runs per model. Aider edit format `diff`, 2 tries per exercise, thinking on at reasoning effort high, temperature 1.0, top-p 0.95, top-k 20, max 32768 tokens per call, server context 65536. Same llamAmpere build and server flags for both; only the model file changed. "Passed" (pass@2) counts an exercise as passed if the tests pass on either of the two tries; pass@1 counts the first try only. The OpenUncensored run was on 2026-12-16 (02:27) and this model's on 2026-12-16 (15:46).
+
+| | OpenUncensored ATX | **this model** |
+|---|---:|---:|
+| Passed, pass@2 (of 40 task-runs) | **24** (60%) | 21 (52.5%) |
+| Run 1 / run 2 (of 20 each) | 11 / 13 | 9 / 12 |
+| pass@1 (first try) | **9** (22.5%) | 6 (15%) |
+| Exercises solved in both runs / in any run (of 20) | 9 / 15 | 7 / 14 |
+| cpp (of 4) | 2 | **4** |
+| go (of 6) | 4 | **5** |
+| java (of 12) | **8** | 4 |
+| javascript (of 4) | **3** | 2 |
+| python (of 8) | 4 | **5** |
+| rust (of 6) | **3** | 1 |
+| Reasoning tokens per task-run (total) | 18.9k (755k) | 13.6k (542k) |
+| Calls that hit the 32k cap | 1 | 4 |
+
+![Coding](charts/coding.png)
+
+- **No significant difference.** Per exercise (passes summed over both runs, ties dropped, two-sided exact sign test), this model did better on 5 exercises, OpenUncensored on 6, and 9 were ties: p = 1.0.
+- **Different profile.** This model passed more on cpp, go and python and fewer on java, rust and JavaScript. With 4 to 12 task-runs per language these are small counts, so I would not read much into the per-language split.
+- **Thinking length.** This model used fewer reasoning tokens per task-run (13.6k against 18.9k) and hit the 32k per-call cap more often (4 calls against 1; it also had 4 context-exhausted task-runs against 1 and 1 malformed edit against 0).
+- **Caveats.** 20 exercises is a small sample, each model was run once per seed, and the two models were run about 13 hours apart, so timing comparisons are not controlled. The result is a rough check of multi-step coding behaviour, not a full benchmark. Raw per-exercise results: `results/coding/`.
+
 ### How to read these results
 
 - **Single runs.** Treat differences of 2-3 points as noise. The thinking-on sets have only 100 (50 harmless) prompts or questions.
-- **No manual audit, no coding agent benchmark, no long-context suite** for this model. The decode and prefill numbers use the same short-prompt harness for all three columns.
-- Raw numbers: `results/` (eval JSON for stock, OpenUncensored and this model, and the encode manifest and logs), `bench/charts.py` redraws the charts from them.
+- **No manual audit, no full coding or agent benchmark, no long-context suite** for this model; the coding check above is a 20-exercise subset. The decode and prefill numbers use the same short-prompt harness for all three columns.
+- Raw numbers: `results/` (eval JSON for stock, OpenUncensored and this model, coding results in `results/coding/`, and the encode manifest and logs), `bench/charts.py` redraws the charts from them.
 
 ## Reproducibility
 

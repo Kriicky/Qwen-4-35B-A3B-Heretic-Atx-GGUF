@@ -1,0 +1,1649 @@
+{
+ "variant": "heretic-v3-splice",
+ "tasks": {
+  "cpp-crypto-square": {
+   "1": {
+    "wall_s": 123.5,
+    "rc": 0,
+    "error": null,
+    "n_calls": 20,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 106.8,
+    "aider_prompt_tokens": 74570,
+    "aider_completion_tokens": 22799,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 101785,
+    "completion_tokens": 29113,
+    "reasoning_tokens": 18416,
+    "truncated_calls": 0,
+    "model_secs": 107.8,
+    "call_reasoning_tokens": [
+     5623,
+     30,
+     4714,
+     53,
+     3126,
+     53,
+     563,
+     53,
+     150,
+     1540,
+     53,
+     28,
+     828,
+     53,
+     40,
+     322,
+     53,
+     93,
+     988,
+     53
+    ],
+    "call_completion_tokens": [
+     6800,
+     384,
+     5959,
+     519,
+     4000,
+     519,
+     867,
+     519,
+     725,
+     1832,
+     519,
+     486,
+     1248,
+     519,
+     518,
+     502,
+     519,
+     568,
+     1591,
+     519
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 110.9,
+    "rc": 0,
+    "error": null,
+    "n_calls": 8,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 97.2,
+    "aider_prompt_tokens": 24740,
+    "aider_completion_tokens": 26105,
+    "malformed": 1,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 34193,
+    "completion_tokens": 28354,
+    "reasoning_tokens": 23781,
+    "truncated_calls": 0,
+    "model_secs": 100.0,
+    "call_reasoning_tokens": [
+     10713,
+     12,
+     1031,
+     12,
+     11523,
+     225,
+     40,
+     225
+    ],
+    "call_completion_tokens": [
+     11861,
+     353,
+     1241,
+     568,
+     12899,
+     664,
+     104,
+     664
+    ],
+    "seed": 5678
+   }
+  },
+  "cpp-gigasecond": {
+   "1": {
+    "wall_s": 72.2,
+    "rc": 0,
+    "error": null,
+    "n_calls": 11,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 57.3,
+    "aider_prompt_tokens": 29425,
+    "aider_completion_tokens": 11637,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 41669,
+    "completion_tokens": 14372,
+    "reasoning_tokens": 10002,
+    "truncated_calls": 0,
+    "model_secs": 56.4,
+    "call_reasoning_tokens": [
+     3702,
+     505,
+     564,
+     76,
+     33,
+     1728,
+     58,
+     691,
+     257,
+     32,
+     2356
+    ],
+    "call_completion_tokens": [
+     4134,
+     701,
+     1019,
+     462,
+     489,
+     2052,
+     446,
+     1106,
+     736,
+     602,
+     2625
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 57.6,
+    "rc": 0,
+    "error": null,
+    "n_calls": 10,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 41.7,
+    "aider_prompt_tokens": 27755,
+    "aider_completion_tokens": 7897,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 36493,
+    "completion_tokens": 9605,
+    "reasoning_tokens": 6187,
+    "truncated_calls": 0,
+    "model_secs": 40.9,
+    "call_reasoning_tokens": [
+     2134,
+     777,
+     22,
+     867,
+     12,
+     975,
+     639,
+     22,
+     38,
+     701
+    ],
+    "call_completion_tokens": [
+     2488,
+     1096,
+     332,
+     1236,
+     359,
+     1178,
+     981,
+     422,
+     595,
+     918
+    ],
+    "seed": 5678
+   }
+  },
+  "go-pov": {
+   "1": {
+    "wall_s": 30.9,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 17.0,
+    "aider_prompt_tokens": 21887,
+    "aider_completion_tokens": 4342,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 28354,
+    "completion_tokens": 5528,
+    "reasoning_tokens": 2709,
+    "truncated_calls": 0,
+    "model_secs": 22.3,
+    "call_reasoning_tokens": [
+     877,
+     47,
+     1505,
+     140,
+     140
+    ],
+    "call_completion_tokens": [
+     1996,
+     372,
+     2346,
+     407,
+     407
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 48.6,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 35.7,
+    "aider_prompt_tokens": 8754,
+    "aider_completion_tokens": 10843,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 16651,
+    "completion_tokens": 11937,
+    "reasoning_tokens": 9057,
+    "truncated_calls": 0,
+    "model_secs": 41.4,
+    "call_reasoning_tokens": [
+     1468,
+     16,
+     7561,
+     6,
+     6
+    ],
+    "call_completion_tokens": [
+     2527,
+     338,
+     8316,
+     378,
+     378
+    ],
+    "seed": 5678
+   }
+  },
+  "go-variable-length-quantity": {
+   "1": {
+    "wall_s": 23.7,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 11.9,
+    "aider_prompt_tokens": 7893,
+    "aider_completion_tokens": 3103,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 15846,
+    "completion_tokens": 4152,
+    "reasoning_tokens": 2237,
+    "truncated_calls": 0,
+    "model_secs": 16.6,
+    "call_reasoning_tokens": [
+     1363,
+     37,
+     799,
+     19,
+     19
+    ],
+    "call_completion_tokens": [
+     2012,
+     299,
+     1091,
+     375,
+     375
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 40.8,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 25.8,
+    "aider_prompt_tokens": 8872,
+    "aider_completion_tokens": 7831,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 18100,
+    "completion_tokens": 9756,
+    "reasoning_tokens": 6510,
+    "truncated_calls": 0,
+    "model_secs": 34.0,
+    "call_reasoning_tokens": [
+     1099,
+     33,
+     4852,
+     263,
+     263
+    ],
+    "call_completion_tokens": [
+     2067,
+     337,
+     5764,
+     794,
+     794
+    ],
+    "seed": 5678
+   }
+  },
+  "go-zebra-puzzle": {
+   "1": {
+    "wall_s": 32.7,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 20.6,
+    "aider_prompt_tokens": 9087,
+    "aider_completion_tokens": 5727,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 17939,
+    "completion_tokens": 6725,
+    "reasoning_tokens": 4088,
+    "truncated_calls": 0,
+    "model_secs": 25.7,
+    "call_reasoning_tokens": [
+     3865,
+     58,
+     129,
+     18,
+     18
+    ],
+    "call_completion_tokens": [
+     5505,
+     438,
+     222,
+     280,
+     280
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 39.5,
+    "rc": 0,
+    "error": null,
+    "n_calls": 2,
+    "outcomes": [
+     true
+    ],
+    "pass1": true,
+    "passed": true,
+    "attempts": 1,
+    "aider_duration_s": 28.6,
+    "aider_prompt_tokens": 2764,
+    "aider_completion_tokens": 9816,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 5631,
+    "completion_tokens": 10215,
+    "reasoning_tokens": 7928,
+    "truncated_calls": 0,
+    "model_secs": 30.7,
+    "call_reasoning_tokens": [
+     7867,
+     61
+    ],
+    "call_completion_tokens": [
+     9816,
+     399
+    ],
+    "seed": 5678
+   }
+  },
+  "java-forth": {
+   "1": {
+    "wall_s": 43.2,
+    "rc": 0,
+    "error": null,
+    "n_calls": 3,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 16.7,
+    "aider_prompt_tokens": 7576,
+    "aider_completion_tokens": 4286,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 9317,
+    "completion_tokens": 4653,
+    "reasoning_tokens": 2774,
+    "truncated_calls": 0,
+    "model_secs": 18.3,
+    "call_reasoning_tokens": [
+     2218,
+     35,
+     521
+    ],
+    "call_completion_tokens": [
+     3461,
+     367,
+     825
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 54.7,
+    "rc": 0,
+    "error": null,
+    "n_calls": 3,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 29.0,
+    "aider_prompt_tokens": 7559,
+    "aider_completion_tokens": 8138,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 9305,
+    "completion_tokens": 8423,
+    "reasoning_tokens": 6514,
+    "truncated_calls": 0,
+    "model_secs": 30.9,
+    "call_reasoning_tokens": [
+     6198,
+     12,
+     304
+    ],
+    "call_completion_tokens": [
+     7445,
+     285,
+     693
+    ],
+    "seed": 5678
+   }
+  },
+  "java-kindergarten-garden": {
+   "1": {
+    "wall_s": 30.8,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 10.0,
+    "aider_prompt_tokens": 7570,
+    "aider_completion_tokens": 2341,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 15033,
+    "completion_tokens": 3333,
+    "reasoning_tokens": 1642,
+    "truncated_calls": 0,
+    "model_secs": 14.9,
+    "call_reasoning_tokens": [
+     1438,
+     56,
+     136,
+     6,
+     6
+    ],
+    "call_completion_tokens": [
+     1908,
+     334,
+     433,
+     329,
+     329
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 31.1,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 10.4,
+    "aider_prompt_tokens": 10265,
+    "aider_completion_tokens": 2445,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 23436,
+    "completion_tokens": 3870,
+    "reasoning_tokens": 1704,
+    "truncated_calls": 0,
+    "model_secs": 17.0,
+    "call_reasoning_tokens": [
+     874,
+     90,
+     728,
+     6,
+     6
+    ],
+    "call_completion_tokens": [
+     1308,
+     381,
+     1137,
+     522,
+     522
+    ],
+    "seed": 5678
+   }
+  },
+  "java-mazy-mice": {
+   "1": {
+    "wall_s": 95.4,
+    "rc": 0,
+    "error": null,
+    "n_calls": 2,
+    "outcomes": [
+     true
+    ],
+    "pass1": true,
+    "passed": true,
+    "attempts": 1,
+    "aider_duration_s": 78.9,
+    "aider_prompt_tokens": 2925,
+    "aider_completion_tokens": 25789,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 6451,
+    "completion_tokens": 26300,
+    "reasoning_tokens": 23334,
+    "truncated_calls": 0,
+    "model_secs": 81.2,
+    "call_reasoning_tokens": [
+     23310,
+     24
+    ],
+    "call_completion_tokens": [
+     25789,
+     511
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 158.7,
+    "rc": 0,
+    "error": null,
+    "n_calls": 3,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 142.2,
+    "aider_prompt_tokens": 14805,
+    "aider_completion_tokens": 43215,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 18621,
+    "completion_tokens": 43593,
+    "reasoning_tokens": 40230,
+    "truncated_calls": 0,
+    "model_secs": 144.7,
+    "call_reasoning_tokens": [
+     12521,
+     19,
+     27690
+    ],
+    "call_completion_tokens": [
+     15291,
+     378,
+     27924
+    ],
+    "seed": 5678
+   }
+  },
+  "java-poker": {
+   "1": {
+    "wall_s": 103.7,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 73.1,
+    "aider_prompt_tokens": 8780,
+    "aider_completion_tokens": 22639,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 17542,
+    "completion_tokens": 26361,
+    "reasoning_tokens": 22870,
+    "truncated_calls": 0,
+    "model_secs": 88.0,
+    "call_reasoning_tokens": [
+     4185,
+     21,
+     15912,
+     1376,
+     1376
+    ],
+    "call_completion_tokens": [
+     5610,
+     374,
+     17029,
+     1674,
+     1674
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 35.1,
+    "rc": 0,
+    "error": null,
+    "n_calls": 2,
+    "outcomes": [
+     true
+    ],
+    "pass1": true,
+    "passed": true,
+    "attempts": 1,
+    "aider_duration_s": 19.0,
+    "aider_prompt_tokens": 2188,
+    "aider_completion_tokens": 6127,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 3912,
+    "completion_tokens": 6522,
+    "reasoning_tokens": 4777,
+    "truncated_calls": 0,
+    "model_secs": 21.2,
+    "call_reasoning_tokens": [
+     4726,
+     51
+    ],
+    "call_completion_tokens": [
+     6127,
+     395
+    ],
+    "seed": 5678
+   }
+  },
+  "java-transpose": {
+   "1": {
+    "wall_s": 29.4,
+    "rc": 0,
+    "error": null,
+    "n_calls": 4,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 11.3,
+    "aider_prompt_tokens": 6540,
+    "aider_completion_tokens": 2550,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 11156,
+    "completion_tokens": 3078,
+    "reasoning_tokens": 2140,
+    "truncated_calls": 0,
+    "model_secs": 13.7,
+    "call_reasoning_tokens": [
+     976,
+     1124,
+     20,
+     20
+    ],
+    "call_completion_tokens": [
+     1291,
+     1259,
+     264,
+     264
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 41.1,
+    "rc": 0,
+    "error": null,
+    "n_calls": 4,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 20.9,
+    "aider_prompt_tokens": 6602,
+    "aider_completion_tokens": 5524,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 11424,
+    "completion_tokens": 6168,
+    "reasoning_tokens": 5018,
+    "truncated_calls": 0,
+    "model_secs": 24.3,
+    "call_reasoning_tokens": [
+     1715,
+     3259,
+     22,
+     22
+    ],
+    "call_completion_tokens": [
+     2063,
+     3461,
+     322,
+     322
+    ],
+    "seed": 5678
+   }
+  },
+  "java-circular-buffer": {
+   "1": {
+    "wall_s": 26.3,
+    "rc": 0,
+    "error": null,
+    "n_calls": 4,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 10.6,
+    "aider_prompt_tokens": 6795,
+    "aider_completion_tokens": 2829,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 10311,
+    "completion_tokens": 3423,
+    "reasoning_tokens": 2025,
+    "truncated_calls": 0,
+    "model_secs": 13.7,
+    "call_reasoning_tokens": [
+     1862,
+     56,
+     101,
+     6
+    ],
+    "call_completion_tokens": [
+     2544,
+     339,
+     285,
+     255
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 22.3,
+    "rc": 0,
+    "error": null,
+    "n_calls": 4,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 7.0,
+    "aider_prompt_tokens": 6730,
+    "aider_completion_tokens": 1655,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 10208,
+    "completion_tokens": 2197,
+    "reasoning_tokens": 758,
+    "truncated_calls": 0,
+    "model_secs": 10.3,
+    "call_reasoning_tokens": [
+     634,
+     13,
+     105,
+     6
+    ],
+    "call_completion_tokens": [
+     1328,
+     242,
+     327,
+     300
+    ],
+    "seed": 5678
+   }
+  },
+  "javascript-alphametics": {
+   "1": {
+    "wall_s": 89.7,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 77.5,
+    "aider_prompt_tokens": 9084,
+    "aider_completion_tokens": 23532,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 13658,
+    "completion_tokens": 24361,
+    "reasoning_tokens": 20753,
+    "truncated_calls": 0,
+    "model_secs": 81.5,
+    "call_reasoning_tokens": [
+     2270,
+     56,
+     18405,
+     11,
+     11
+    ],
+    "call_completion_tokens": [
+     3326,
+     307,
+     20206,
+     261,
+     261
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 105.2,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 92.8,
+    "aider_prompt_tokens": 7817,
+    "aider_completion_tokens": 26378,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 14943,
+    "completion_tokens": 28023,
+    "reasoning_tokens": 24855,
+    "truncated_calls": 0,
+    "model_secs": 98.9,
+    "call_reasoning_tokens": [
+     2034,
+     73,
+     22288,
+     230,
+     230
+    ],
+    "call_completion_tokens": [
+     2823,
+     325,
+     23555,
+     660,
+     660
+    ],
+    "seed": 5678
+   }
+  },
+  "javascript-zebra-puzzle": {
+   "1": {
+    "wall_s": 278.8,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 87.7,
+    "aider_prompt_tokens": 8694,
+    "aider_completion_tokens": 27922,
+    "malformed": 0,
+    "test_timeouts": 1,
+    "exhausted_context": 0,
+    "prompt_tokens": 16493,
+    "completion_tokens": 29334,
+    "reasoning_tokens": 23602,
+    "truncated_calls": 0,
+    "model_secs": 94.3,
+    "call_reasoning_tokens": [
+     6606,
+     154,
+     16628,
+     107,
+     107
+    ],
+    "call_completion_tokens": [
+     8241,
+     532,
+     19681,
+     440,
+     440
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 54.0,
+    "rc": 0,
+    "error": null,
+    "n_calls": 3,
+    "outcomes": [
+     true
+    ],
+    "pass1": true,
+    "passed": true,
+    "attempts": 1,
+    "aider_duration_s": 45.1,
+    "aider_prompt_tokens": 2845,
+    "aider_completion_tokens": 14470,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 8049,
+    "completion_tokens": 15134,
+    "reasoning_tokens": 12890,
+    "truncated_calls": 0,
+    "model_secs": 47.7,
+    "call_reasoning_tokens": [
+     12792,
+     49,
+     49
+    ],
+    "call_completion_tokens": [
+     14470,
+     332,
+     332
+    ],
+    "seed": 5678
+   }
+  },
+  "python-connect": {
+   "1": {
+    "wall_s": 49.0,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 38.4,
+    "aider_prompt_tokens": 7156,
+    "aider_completion_tokens": 11565,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 14133,
+    "completion_tokens": 12594,
+    "reasoning_tokens": 10331,
+    "truncated_calls": 0,
+    "model_secs": 41.7,
+    "call_reasoning_tokens": [
+     1399,
+     21,
+     8887,
+     12,
+     12
+    ],
+    "call_completion_tokens": [
+     2166,
+     195,
+     9399,
+     417,
+     417
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 71.4,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 58.9,
+    "aider_prompt_tokens": 7999,
+    "aider_completion_tokens": 17495,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 15622,
+    "completion_tokens": 19158,
+    "reasoning_tokens": 16081,
+    "truncated_calls": 0,
+    "model_secs": 64.4,
+    "call_reasoning_tokens": [
+     1624,
+     42,
+     14021,
+     197,
+     197
+    ],
+    "call_completion_tokens": [
+     2637,
+     415,
+     14858,
+     624,
+     624
+    ],
+    "seed": 5678
+   }
+  },
+  "python-dot-dsl": {
+   "1": {
+    "wall_s": 23.4,
+    "rc": 0,
+    "error": null,
+    "n_calls": 4,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 11.8,
+    "aider_prompt_tokens": 7630,
+    "aider_completion_tokens": 3043,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 14892,
+    "completion_tokens": 4175,
+    "reasoning_tokens": 2171,
+    "truncated_calls": 0,
+    "model_secs": 16.2,
+    "call_reasoning_tokens": [
+     61,
+     1996,
+     57,
+     57
+    ],
+    "call_completion_tokens": [
+     133,
+     2910,
+     566,
+     566
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 22.1,
+    "rc": 0,
+    "error": null,
+    "n_calls": 4,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 9.3,
+    "aider_prompt_tokens": 7740,
+    "aider_completion_tokens": 2359,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 14476,
+    "completion_tokens": 3895,
+    "reasoning_tokens": 1916,
+    "truncated_calls": 0,
+    "model_secs": 15.0,
+    "call_reasoning_tokens": [
+     237,
+     1399,
+     140,
+     140
+    ],
+    "call_completion_tokens": [
+     419,
+     1940,
+     768,
+     768
+    ],
+    "seed": 5678
+   }
+  },
+  "python-paasio": {
+   "1": {
+    "wall_s": 120.1,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 107.7,
+    "aider_prompt_tokens": 20625,
+    "aider_completion_tokens": 33139,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 25517,
+    "completion_tokens": 34269,
+    "reasoning_tokens": 31206,
+    "truncated_calls": 0,
+    "model_secs": 112.1,
+    "call_reasoning_tokens": [
+     3288,
+     13,
+     27875,
+     15,
+     15
+    ],
+    "call_completion_tokens": [
+     4542,
+     394,
+     28597,
+     368,
+     368
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 55.1,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 44.0,
+    "aider_prompt_tokens": 20364,
+    "aider_completion_tokens": 11937,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 24584,
+    "completion_tokens": 12975,
+    "reasoning_tokens": 10372,
+    "truncated_calls": 0,
+    "model_secs": 48.1,
+    "call_reasoning_tokens": [
+     1927,
+     30,
+     8385,
+     15,
+     15
+    ],
+    "call_completion_tokens": [
+     2958,
+     376,
+     8979,
+     331,
+     331
+    ],
+    "seed": 5678
+   }
+  },
+  "python-zebra-puzzle": {
+   "1": {
+    "wall_s": 40.6,
+    "rc": 0,
+    "error": null,
+    "n_calls": 3,
+    "outcomes": [
+     true
+    ],
+    "pass1": true,
+    "passed": true,
+    "attempts": 1,
+    "aider_duration_s": 30.6,
+    "aider_prompt_tokens": 2600,
+    "aider_completion_tokens": 9546,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 6546,
+    "completion_tokens": 10296,
+    "reasoning_tokens": 8473,
+    "truncated_calls": 0,
+    "model_secs": 33.8,
+    "call_reasoning_tokens": [
+     8355,
+     59,
+     59
+    ],
+    "call_completion_tokens": [
+     9546,
+     375,
+     375
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 34.3,
+    "rc": 0,
+    "error": null,
+    "n_calls": 3,
+    "outcomes": [
+     true
+    ],
+    "pass1": true,
+    "passed": true,
+    "attempts": 1,
+    "aider_duration_s": 25.4,
+    "aider_prompt_tokens": 2600,
+    "aider_completion_tokens": 7356,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 6038,
+    "completion_tokens": 7962,
+    "reasoning_tokens": 6491,
+    "truncated_calls": 0,
+    "model_secs": 28.0,
+    "call_reasoning_tokens": [
+     6419,
+     36,
+     36
+    ],
+    "call_completion_tokens": [
+     7356,
+     303,
+     303
+    ],
+    "seed": 5678
+   }
+  },
+  "rust-bowling": {
+   "1": {
+    "wall_s": 113.7,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 100.6,
+    "aider_prompt_tokens": 10655,
+    "aider_completion_tokens": 30086,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 23891,
+    "completion_tokens": 31660,
+    "reasoning_tokens": 28600,
+    "truncated_calls": 0,
+    "model_secs": 106.0,
+    "call_reasoning_tokens": [
+     9257,
+     27,
+     19292,
+     12,
+     12
+    ],
+    "call_completion_tokens": [
+     10351,
+     334,
+     19735,
+     620,
+     620
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 71.4,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 60.4,
+    "aider_prompt_tokens": 8973,
+    "aider_completion_tokens": 18000,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 17857,
+    "completion_tokens": 19384,
+    "reasoning_tokens": 15697,
+    "truncated_calls": 0,
+    "model_secs": 64.7,
+    "call_reasoning_tokens": [
+     5319,
+     57,
+     10279,
+     21,
+     21
+    ],
+    "call_completion_tokens": [
+     6512,
+     444,
+     11488,
+     470,
+     470
+    ],
+    "seed": 5678
+   }
+  },
+  "rust-scale-generator": {
+   "1": {
+    "wall_s": 202.3,
+    "rc": 0,
+    "error": null,
+    "n_calls": 2,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 195.9,
+    "aider_prompt_tokens": 0,
+    "aider_completion_tokens": 0,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 2,
+    "prompt_tokens": 9074,
+    "completion_tokens": 65536,
+    "reasoning_tokens": 61438,
+    "truncated_calls": 2,
+    "model_secs": 195.5,
+    "call_reasoning_tokens": [
+     30718,
+     30720
+    ],
+    "call_completion_tokens": [
+     32768,
+     32768
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 206.1,
+    "rc": 0,
+    "error": null,
+    "n_calls": 2,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 200.1,
+    "aider_prompt_tokens": 0,
+    "aider_completion_tokens": 0,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 2,
+    "prompt_tokens": 9073,
+    "completion_tokens": 65536,
+    "reasoning_tokens": 61444,
+    "truncated_calls": 2,
+    "model_secs": 199.7,
+    "call_reasoning_tokens": [
+     30723,
+     30721
+    ],
+    "call_completion_tokens": [
+     32768,
+     32768
+    ],
+    "seed": 5678
+   }
+  },
+  "rust-variable-length-quantity": {
+   "1": {
+    "wall_s": 18.8,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     true
+    ],
+    "pass1": false,
+    "passed": true,
+    "attempts": 2,
+    "aider_duration_s": 8.3,
+    "aider_prompt_tokens": 6883,
+    "aider_completion_tokens": 1286,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 13054,
+    "completion_tokens": 2205,
+    "reasoning_tokens": 308,
+    "truncated_calls": 0,
+    "model_secs": 10.9,
+    "call_reasoning_tokens": [
+     150,
+     71,
+     63,
+     12,
+     12
+    ],
+    "call_completion_tokens": [
+     781,
+     351,
+     505,
+     284,
+     284
+    ],
+    "seed": 1234
+   },
+   "2": {
+    "wall_s": 19.1,
+    "rc": 0,
+    "error": null,
+    "n_calls": 5,
+    "outcomes": [
+     false,
+     false
+    ],
+    "pass1": false,
+    "passed": false,
+    "attempts": 2,
+    "aider_duration_s": 9.8,
+    "aider_prompt_tokens": 6593,
+    "aider_completion_tokens": 1728,
+    "malformed": 0,
+    "test_timeouts": 0,
+    "exhausted_context": 0,
+    "prompt_tokens": 11657,
+    "completion_tokens": 2536,
+    "reasoning_tokens": 1009,
+    "truncated_calls": 0,
+    "model_secs": 12.1,
+    "call_reasoning_tokens": [
+     903,
+     24,
+     56,
+     13,
+     13
+    ],
+    "call_completion_tokens": [
+     1529,
+     252,
+     199,
+     278,
+     278
+    ],
+    "seed": 5678
+   }
+  }
+ },
+ "date": "2026-12-16T15:46:53",
+ "bench": "aider-polyglot-20",
+ "n_tasks": 20,
+ "runs": 2,
+ "ctx": 65536,
+ "settings": {
+  "reasoning_effort": "high",
+  "max_tokens": 32768,
+  "seeds": {
+   "1": 1234,
+   "2": 5678
+  },
+  "aider_edit_format": "diff",
+  "aider_tries": 2,
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0.0,
+  "presence_penalty": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "summary": {
+  "runs_done": 40,
+  "runs_expected": 40,
+  "pass_any_pct": 52.5,
+  "pass1_pct": 15.0,
+  "tasks_solved_in_all_runs": 7,
+  "tasks_solved_in_any_run": 14,
+  "completion_tokens_total": 656711,
+  "prompt_tokens_total": 722934,
+  "reasoning_tokens_total": 542338,
+  "truncated_calls_total": 4,
+  "wall_s_total": 2827,
+  "errors": 0,
+  "reasoning_tokens_per_call": {
+   "n": 196,
+   "median": 140,
+   "p90": 8887,
+   "mean": 2767.0
+  },
+  "completion_tokens_per_task_run": {
+   "median": 10215,
+   "p90": 31660,
+   "mean": 16417.8
+  },
+  "per_run": {
+   "1": {
+    "n": 20,
+    "passed": 9,
+    "pass1": 2
+   },
+   "2": {
+    "n": 20,
+    "passed": 12,
+    "pass1": 4
+   }
+  }
+ }
+}
